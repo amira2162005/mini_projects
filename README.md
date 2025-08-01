@@ -1,0 +1,1 @@
+A collection of mini data science projects demonstrating key concepts such as data cleaning, machine learning, and data visualization. Projects include Titanic survival prediction, fake news detection (DanaFake), and a general pipeline project covering the full data science workflow.
